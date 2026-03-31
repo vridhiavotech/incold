@@ -1,0 +1,292 @@
+
+
+.technical-committees-wrapper {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+
+.technical-committees-hero {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 0 50% 50% / 0 0 1.5% 1.5%;
+  overflow: hidden;
+}
+
+.technical-committees-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.technical-committees-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 0 20px;
+  max-width: 800px;
+}
+
+.technical-committees-hero-title {
+  font-size: 60px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+/* Main Content */
+.technical-committees-main {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.technical-committees-content {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.technical-committees-section-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: black;
+  margin: 0 0 20px 0;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.technical-committees-description {
+  font-size: 16px;
+  color: #333333;
+  line-height: 1.6;
+  margin: 0 0 30px 0;
+}
+
+.technical-committees-highlight {
+  color: #1a237e;
+  font-weight: 600;
+}
+
+/* Table Container - IMPROVED RESPONSIVENESS */
+.technical-committees-table-container {
+  margin-top: 20px;
+  overflow-x: auto;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+}
+
+.technical-committees-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px; /* Minimum width for very small screens */
+  table-layout: fixed; /* Better control over column widths */
+}
+
+.technical-committees-table-header {
+  background-color: #1a237e;
+  color: #ffffff;
+  text-align: left;
+  padding: 18px 20px;
+  font-size: 17px;
+  font-weight: 600;
+  border: none;
+  position: sticky;
+  top: 0; /* Make headers sticky when scrolling */
+}
+
+.technical-committees-table-row {
+  border-bottom: 1px solid #e0e0e0;
+  transition: background-color 0.2s ease;
+}
+
+.technical-committees-table-row:last-child {
+  border-bottom: none;
+}
+
+.technical-committees-table-row:hover {
+  background-color: #f8f9ff;
+}
+
+.technical-committees-code-cell {
+  padding: 18px 20px;
+  width: 120px;
+  min-width: 120px; /* Fixed minimum width for code column */
+  max-width: 120px; /* Fixed maximum width for code column */
+  font-weight: 600;
+  color: #1a237e;
+  font-size: 16px;
+  vertical-align: top;
+  background-color: #f8f9ff;
+  border-right: 1px solid #e0e0e0;
+  word-break: break-word; /* Prevent long codes from breaking layout */
+}
+
+.technical-committees-name-cell {
+  padding: 18px 20px;
+  font-size: 16px;
+  color: #333333;
+  line-height: 1.6;
+  vertical-align: top;
+  word-break: break-word; /* Ensure long names wrap properly */
+}
+
+.technical-committees-adhoc-tag {
+  display: inline-block;
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 4px;
+  margin-left: 10px;
+  font-weight: 500;
+  vertical-align: middle;
+  white-space: nowrap; /* Prevent tag from breaking */
+}
+
+/* Mobile-First Responsive Styles */
+@media (max-width: 1024px) {
+  .technical-committees-table {
+    min-width: 500px;
+  }
+}
+
+@media (max-width: 768px) {
+  .technical-committees-hero {
+    height: 300px;
+    border-radius: 0 0 50% 50% / 0 0 2% 2%;
+  }
+  
+  .technical-committees-hero-title {
+    font-size: 32px;
+  }
+  
+  .technical-committees-content {
+    padding: 25px 20px;
+  }
+  
+  .technical-committees-section-title {
+    font-size: 26px;
+  }
+  
+  .technical-committees-table {
+    min-width: 400px; /* Reduced for tablets */
+  }
+  
+  .technical-committees-table-header {
+    padding: 14px 16px;
+    font-size: 16px;
+  }
+  
+  .technical-committees-code-cell {
+    padding: 14px 16px;
+    width: 100px;
+    min-width: 100px;
+    max-width: 100px;
+    font-size: 15px;
+  }
+  
+  .technical-committees-name-cell {
+    padding: 14px 16px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .technical-committees-hero-title {
+    font-size: 28px;
+  }
+  
+  .technical-committees-section-title {
+    font-size: 22px;
+  }
+  
+  .technical-committees-description {
+    font-size: 15px;
+  }
+  
+  .technical-committees-table {
+    min-width: 300px; /* Further reduced for phones */
+  }
+  
+  .technical-committees-table-header,
+  .technical-committees-code-cell,
+  .technical-committees-name-cell {
+    padding: 12px 14px;
+  }
+  
+  .technical-committees-code-cell {
+    width: 80px;
+    min-width: 80px;
+    max-width: 80px;
+    font-size: 14px;
+  }
+  
+  .technical-committees-name-cell {
+    font-size: 14px;
+  }
+  
+  .technical-committees-adhoc-tag {
+    font-size: 11px;
+    margin-left: 6px;
+    padding: 2px 8px;
+  }
+}
+
+/* For very small screens (iPhone SE, etc.) */
+@media (max-width: 360px) {
+  .technical-committees-table {
+    min-width: 280px;
+  }
+  
+  .technical-committees-code-cell {
+    width: 70px;
+    min-width: 70px;
+    max-width: 70px;
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+  
+  .technical-committees-name-cell {
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .technical-committees-hero {
+    height: 200px;
+  }
+  
+  .technical-committees-table-row {
+    break-inside: avoid;
+  }
+  
+  .technical-committees-table-container {
+    overflow-x: visible;
+  }
+  
+  .technical-committees-table {
+    min-width: auto;
+    width: 100%;
+  }
+}
